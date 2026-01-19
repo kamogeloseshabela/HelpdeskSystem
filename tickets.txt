@@ -1,0 +1,4 @@
+TKT001|Kamogelo Seshabela|Computer not connected to the internet|Open|2026-01-19 21:08
+TKT002|Reabetswe|I need to be connected to the printer|Open|2026-01-19 21:09
+TKT003|user|Connection to the printer|Open|2026-01-19 21:58
+TKT004|user|My proxy is off|Open|High|2026-01-19 22:21
